@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — HimShakti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" style="text-decoration:none;">HimShakti</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="snacks.html">Snacks</a>
+        <a href="juices.html">Juices</a>
+        <a href="pickles.html">Pickles</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="header-cart-wrapper">
+        <button class="header-cart" aria-label="Cart summary" type="button">
+          <span class="cart-icon">🛒</span>
+          <span id="headerCartCount" class="cart-badge">0</span>
+        </button>
+        <div id="headerCartDropdown" class="cart-dropdown">
+          <h4>Your Cart</h4>
+          <div id="dropdownItemsList" class="dropdown-items-list"></div>
+          <hr style="border:0; border-top:1px solid var(--border); margin: 0.5rem 0;">
+          <a href="index.html#checkout" class="btn btn-primary" style="width:100%; font-size: 0.8rem; padding: 0.6rem;">Go to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About HimShakti</h2>
+          <p>Crafting heritage into every package since 2005.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-intro">
+            <p>HimShakti is rooted in the belief that the purest ingredients come from the peaks. We transform raw Himalayan millets, fruits, and spices into nutritious, convenient food solutions without compromising on taste or tradition. Every product reflects our commitment to connecting farms with families.</p>
+            <h3>Why HimShakti?</h3>
+            <ul class="feature-list">
+              <li>Direct sourcing from Himalayan farmers and cooperatives</li>
+              <li>Zero artificial additives or preservatives</li>
+              <li>Cold-processed and hand-crafted techniques</li>
+              <li>Fully traceable supply chain from farm to table</li>
+            </ul>
+          </div>
+          <div class="values-grid">
+            <div class="value-card">
+              <span class="value-icon">🏔️</span>
+              <h3>Purity</h3>
+              <p>We source only from the pristine peaks of the Himalayas, ensuring every ingredient carries the authenticity of mountain heritage.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">🔬</span>
+              <h3>Innovation</h3>
+              <p>Modern processing meets traditional recipes. We blend science with heritage to create products that are both timeless and contemporary.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">🌍</span>
+              <h3>Sustainability</h3>
+              <p>Eco-friendly packaging, minimal waste, and fair-trade practices. We grow with purpose, leaving the earth better than we found it.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">✅</span>
+              <h3>Trust</h3>
+              <p>Transparent sourcing, rigorous quality checks, and honest communication. Your trust drives every decision we make.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top: 3rem;">
+          <a class="btn btn-primary" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 HimShakti Food Processing. All rights reserved.</p>
+      <p>Made for quality food production and supply chain excellence.</p>
+    </div>
+  </footer>
+</body>
+</html>

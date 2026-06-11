@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Juices & Cordials — HimShakti</title>
+  <link href="styles.css" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" style="text-decoration:none;">HimShakti</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="snacks.html">Snacks</a>
+        <a href="juices.html">Juices</a>
+        <a href="pickles.html">Pickles</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="header-cart-wrapper">
+        <button class="header-cart" aria-label="Cart summary" type="button">
+          <span class="cart-icon">🛒</span>
+          <span id="headerCartCount" class="cart-badge">0</span>
+        </button>
+        <div id="headerCartDropdown" class="cart-dropdown">
+          <h4>Your Cart</h4>
+          <div id="dropdownItemsList" class="dropdown-items-list"></div>
+          <hr style="border:0; border-top:1px solid var(--border); margin: 0.5rem 0;">
+          <a href="index.html#checkout" class="btn btn-primary" style="width:100%; font-size: 0.8rem; padding: 0.6rem;">Go to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section category-page-section juices-page-bg">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Juices & Cordials</h2>
+          <p>Fresh wild-berry juices and concentrated cordials from Himalayan orchards.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="product-card card-buransh" data-product="Wild Buransh Flower Juice">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 1.2k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.8</span>
+            </div>
+            <h3>Wild Buransh Flower Juice</h3>
+            <p>Delicate rhododendron flower extract, lightly sweetened.</p>
+            <div class="weight-selector">
+              <label>Size:</label>
+              <select class="product-weight">
+                <option value="250ml" data-price="50">250ml - ₹50</option>
+                <option value="500ml" data-price="90">500ml - ₹90</option>
+                <option value="1000ml" data-price="130">1000ml - ₹130</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">50</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-seabuckthorn" data-product="Mountain Seabuckthorn & Apple Blend">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 850</span>
+              <span class="stat-icon" title="Rating">⭐ 4.7</span>
+            </div>
+            <h3>Mountain Seabuckthorn & Apple Blend</h3>
+            <p>Tangy seabuckthorn balanced with apple. Rich in vitamin C.</p>
+            <div class="weight-selector">
+              <label>Size:</label>
+              <select class="product-weight">
+                <option value="250ml" data-price="50">250ml - ₹50</option>
+                <option value="500ml" data-price="90">500ml - ₹90</option>
+                <option value="1000ml" data-price="130">1000ml - ₹130</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">50</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-kafal" data-product="Pure Kafal Summer Cordial">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 2.1k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.9</span>
+            </div>
+            <h3>Pure Kafal Summer Cordial</h3>
+            <p>Concentrated kafal cordial — dilute 1:6 for a refreshing drink.</p>
+            <div class="weight-selector">
+              <label>Size:</label>
+              <select class="product-weight">
+                <option value="250ml" data-price="50">250ml - ₹50</option>
+                <option value="500ml" data-price="90">500ml - ₹90</option>
+                <option value="1000ml" data-price="130">1000ml - ₹130</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">50</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+        </div>
+
+        <p><a class="btn btn-primary" href="index.html">Back to Home</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Details Modal -->
+  <div id="productModal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modalBody" class="modal-body">
+      </div>
+    </div>
+  </div>
+
+  <div class="floating-menu" aria-hidden="false">
+    <button class="floating-toggle" aria-label="Open categories">Categories ▾</button>
+    <nav class="menu-list" aria-label="Product categories">
+      <a class="menu-item" href="snacks.html">Snacks</a>
+      <a class="menu-item" href="juices.html">Juices & Cordials</a>
+      <a class="menu-item" href="pickles.html">Pickles & Chutneys</a>
+    </nav>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 HimShakti Food Processing.</p>
+    </div>
+  </footer>
+</body>
+</html>

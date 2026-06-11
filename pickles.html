@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pickles & Chutneys — HimShakti</title>
+  <link href="styles.css" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">HimShakti</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="snacks.html">Snacks</a>
+        <a href="juices.html">Juices</a>
+        <a href="pickles.html">Pickles</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-cart-wrapper">
+        <button class="header-cart" aria-label="Cart summary" type="button">
+          <span class="cart-icon">🛒</span>
+          <span id="headerCartCount" class="cart-badge">0</span>
+        </button>
+        <div id="headerCartDropdown" class="cart-dropdown">
+          <h4>Your Cart</h4>
+          <div id="dropdownItemsList" class="dropdown-items-list"></div>
+          <hr style="border:0; border-top:1px solid var(--border); margin: 0.5rem 0;">
+          <a href="index.html#checkout" class="btn btn-primary" style="width:100%; font-size: 0.8rem; padding: 0.6rem;">Go to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section category-page-section pickles-page-bg">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Pickles & Chutneys</h2>
+          <p>Traditional pickles crafted with Himalayan fruits and spices.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="product-card card-galgal" data-product="Pahadi Galgal & Green Chilli Pickle">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 920</span>
+              <span class="stat-icon" title="Rating">⭐ 4.6</span>
+            </div>
+            <h3>Pahadi Galgal & Green Chilli Pickle</h3>
+            <p>Tangy galgal fruit pickled with green chillies and spices. 300g jar.</p>
+            <p><strong>Price:</strong> ₹260</p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-bhangira" data-product="Wild Bhangira & Jackfruit Pickle">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 580</span>
+              <span class="stat-icon" title="Rating">⭐ 4.8</span>
+            </div>
+            <h3>Wild Bhangira & Jackfruit Pickle</h3>
+            <p>Unique wild bhangira blended with jackfruit. 300g jar.</p>
+            <p><strong>Price:</strong> ₹280</p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-bhang-chutney" data-product="Smoked Bhang & Garlic Chutney Pickle">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 1.4k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.9</span>
+            </div>
+            <h3>Smoked Bhang & Garlic Chutney Pickle</h3>
+            <p>Smoked hemp seeds married with garlic and spices. 300g jar.</p>
+            <p><strong>Price:</strong> ₹300</p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+        </div>
+
+        <p><a class="btn btn-primary" href="index.html">Back to Home</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Details Modal -->
+  <div id="productModal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modalBody" class="modal-body">
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 HimShakti Food Processing.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snacks — HimShakti</title>
+  <link href="styles.css" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">HimShakti</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="snacks.html">Snacks</a>
+        <a href="juices.html">Juices</a>
+        <a href="pickles.html">Pickles</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-cart-wrapper">
+        <button class="header-cart" aria-label="Cart summary" type="button">
+          <span class="cart-icon">🛒</span>
+          <span id="headerCartCount" class="cart-badge">0</span>
+        </button>
+        <div id="headerCartDropdown" class="cart-dropdown">
+          <h4>Your Cart</h4>
+          <div id="dropdownItemsList" class="dropdown-items-list"></div>
+          <hr style="border:0; border-top:1px solid var(--border); margin: 0.5rem 0;">
+          <a href="index.html#checkout" class="btn btn-primary" style="width:100%; font-size: 0.8rem; padding: 0.6rem;">Go to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section category-page-section snacks-page-bg">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Snacks</h2>
+          <p>Handcrafted Himalayan snacks — roasted millets and nutritious bakes.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="product-card card-munchies" data-product="Roasted Jhangora Peri-Peri Munchies" data-image="images/jhangora-card.jpg">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 3.2k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.8</span>
+            </div>
+            <h3>Roasted Jhangora Peri-Peri Munchies</h3>
+            <p>Spicy roasted barnyard millet with peri-peri blend. Ingredients: jhangora, chilli, oil, salt.</p>
+            <div class="weight-selector">
+              <label>Weight:</label>
+              <select class="product-weight">
+                <option value="120g" data-price="100">120g - ₹100</option>
+                <option value="240g" data-price="190">240g - ₹190</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">100</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-cookies" data-product="Crunchy Ragi & Almond Cookies">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 2.4k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.9</span>
+            </div>
+            <h3>Crunchy Ragi & Almond Cookies</h3>
+            <p>Finger millet cookies with almond pieces. Ingredients: ragi, almond, jaggery, ghee.</p>
+            <div class="weight-selector">
+              <label>Weight:</label>
+              <select class="product-weight">
+                <option value="120g" data-price="100">120g - ₹100</option>
+                <option value="240g" data-price="190">240g - ₹190</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">100</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-khakhra" data-product="Madua & Flax Seed Diet Khakhra">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 1.7k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.7</span>
+            </div>
+            <h3>Madua & Flax Seed Diet Khakhra</h3>
+            <p>Pearl millet crackers with flax seeds. Ingredients: madua, flax, salt, roasted spices.</p>
+            <div class="weight-selector">
+              <label>Weight:</label>
+              <select class="product-weight">
+                <option value="120g" data-price="100">120g - ₹100</option>
+                <option value="240g" data-price="190">240g - ₹190</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">100</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+
+          <article class="product-card card-pops" data-product="Popped Kodo Millet Caramel Pops">
+            <div class="product-stats">
+              <span class="stat-icon" title="Orders">📦 4.5k</span>
+              <span class="stat-icon" title="Rating">⭐ 4.9</span>
+            </div>
+            <h3>Popped Kodo Millet Caramel Pops</h3>
+            <p>Light popped kodo millet coated in caramel. Ingredients: kodo millet, sugar, butter.</p>
+            <div class="weight-selector">
+              <label>Weight:</label>
+              <select class="product-weight">
+                <option value="120g" data-price="100">120g - ₹100</option>
+                <option value="240g" data-price="190">240g - ₹190</option>
+              </select>
+            </div>
+            <p><strong>Price:</strong> ₹<span class="display-price">100</span></p>
+            <button class="btn btn-secondary btn-add" type="button">Add to Cart</button>
+          </article>
+        </div>
+
+        <p><a class="btn btn-primary" href="index.html">Back to Home</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Details Modal -->
+  <div id="productModal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modalBody" class="modal-body">
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 HimShakti Food Processing.</p>
+    </div>
+  </footer>
+</body>
+</html>
